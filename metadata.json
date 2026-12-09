@@ -1,0 +1,6 @@
+{
+  "name": "Estampex — Engenharia, Estamparia e Usinagem de Precisão",
+  "description": "Estamparia em prensas de até 160 toneladas, usinagem CNC, ferramentaria própria e corte técnico de perfis em alumínio para linhas industriais exigentes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

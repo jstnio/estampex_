@@ -1,0 +1,590 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estampex — Engenharia, Estamparia e Usinagem de Precisão</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="487058b8a0cda78b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#00513D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F6B52',
+        'light-on-primary-container': '#98E8C9',
+        'light-secondary': '#A73918',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE7952',
+        'light-on-secondary-container': '#6C1900',
+        'light-tertiary': '#74322B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#914940',
+        'light-on-tertiary-container': '#FFCCC5',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAF6',
+        'light-on-background': '#181D1A',
+        'light-surface': '#F7FAF6',
+        'light-surface-dim': '#D7DBD7',
+        'light-surface-bright': '#F7FAF6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F4F0',
+        'light-surface-container': '#EBEFEB',
+        'light-surface-container-high': '#E6E9E5',
+        'light-surface-container-highest': '#E0E3DF',
+        'light-on-surface': '#181D1A',
+        'light-surface-variant': '#DAE5DE',
+        'light-on-surface-variant': '#3F4944',
+        'light-outline': '#6F7A74',
+        'light-outline-variant': '#BEC9C2',
+        'light-inverse-surface': '#2D312F',
+        'light-inverse-on-surface': '#EEF2EE',
+        'light-inverse-primary': '#86D6B7',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#86D6B7',
+        'dark-on-primary': '#003829',
+        'dark-primary-container': '#0F6B52',
+        'dark-on-primary-container': '#98E8C9',
+        'dark-secondary': '#FFB5A0',
+        'dark-on-secondary': '#601500',
+        'dark-secondary-container': '#8A2403',
+        'dark-on-secondary-container': '#FFA085',
+        'dark-tertiary': '#FFB4A9',
+        'dark-on-tertiary': '#581D17',
+        'dark-tertiary-container': '#914940',
+        'dark-on-tertiary-container': '#FFCCC5',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101412',
+        'dark-on-background': '#E0E3DF',
+        'dark-surface': '#101412',
+        'dark-surface-dim': '#101412',
+        'dark-surface-bright': '#363A38',
+        'dark-surface-container-lowest': '#0B0F0D',
+        'dark-surface-container-low': '#181D1A',
+        'dark-surface-container': '#1C211E',
+        'dark-surface-container-high': '#272B29',
+        'dark-surface-container-highest': '#313633',
+        'dark-on-surface': '#E0E3DF',
+        'dark-surface-variant': '#3F4944',
+        'dark-on-surface-variant': '#BEC9C2',
+        'dark-outline': '#88938D',
+        'dark-outline-variant': '#3F4944',
+        'dark-inverse-surface': '#E0E3DF',
+        'dark-inverse-on-surface': '#2D312F',
+        'dark-inverse-primary': '#0F6B52',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Red Hat Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Site Navigation -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="#topo" class="flex items-center gap-gutter-sm group focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-primary text-light-on-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">hexagon</span>
+          </span>
+          <span class="font-headline text-title-lg text-light-on-surface tracking-tight" data-design-text-token="title-lg">Estampex</span>
+        </a>
+
+        <nav aria-label="Navegação principal" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#processo" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="body-sm">Processo produtivo</a>
+          <a href="#capacidades" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="body-sm">Peças &amp; Setores</a>
+          <a href="#historia" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="body-sm">Engenharia &amp; História</a>
+          <a href="#contato" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="body-sm">Contato</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <!-- COMPONENT: button-primary -->
+          <a href="#contato" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span data-design-text-token="label-lg">Solicitar orçamento</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="topo" class="flex-1">
+
+      <!-- Magazine Grid Hero -->
+      <section class="max-w-7xl mx-auto px-page-margin pt-section pb-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <!-- Left Editorial Column -->
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg items-start">
+            <!-- COMPONENT: chip-with-icon -->
+            <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified</span>
+              <span data-design-text-token="label-md">+60 ANOS DE INDÚSTRIA BRASILEIRA</span>
+            </span>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+              Da chapa bruta à peça exata.
+            </h1>
+
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">
+              Estamparia em prensas de até 160 toneladas, usinagem CNC, ferramentaria própria e corte técnico de perfis em alumínio para linhas industriais exigentes.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <!-- COMPONENT: button-with-icon -->
+              <a href="#capacidades" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-light-secondary text-light-on-secondary font-body text-label-lg hover:bg-light-tertiary transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">precision_manufacturing</span>
+                <span data-design-text-token="label-lg">Explorar capacidades</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="#processo" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-light-surface-container-high text-light-on-surface border border-light-outline-variant font-body text-label-lg hover:bg-light-surface-variant transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="label-lg">Ver processo produtivo</span>
+              </a>
+            </div>
+
+            <!-- Inline Precision Specs Strip -->
+            <div class="grid grid-cols-3 gap-gutter-lg w-full pt-gutter-lg border-t border-light-outline-variant">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">1–160 t</span>
+                <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Prensas de estamparia</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">8 ligas</span>
+                <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Metais e polímeros</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">CLP</span>
+                <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Corte de baixa tolerância</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Visual Showcase -->
+          <div class="lg:col-span-6">
+            <div class="relative rounded-xl overflow-hidden bg-light-surface-container-low p-gutter-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBl8WXWATXbQqh-AmdNB3bpqKBXHpXEpfBs66x0Rn88F_9y3qRLj7k4jvsbQLkX_flZW0qyWGY1usemfgrR-QOCH3obJp3g01PgVuGNqC7SqnDJwMfniSA0WRdhCdW-W2LWrpsuWN_1TCm-mG-c1gxvy8VDIsG0GXNHY9cQPH5oF8bLzVcD7Nmxnd0peHei40qGsof5vs57cyxR49kaHtBvo5_GgmO1sI_SAwtirAiy-uA3i5D7folUCWcEKqd-sA" alt="Componentes industriais estampados e usinados em latão, cobre e alumínio escovado" class="w-full aspect-[4/3] object-cover rounded-lg" data-stitch-original-src="1509f435f46ff2a5===../../images/hero_precision_parts.jpg">
+              <div class="mt-gutter-md flex flex-wrap items-center justify-between gap-gutter-md px-gutter-sm pb-gutter-xs">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">PORTFÓLIO DE PRODUÇÃO SERIADA</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Latão, cobre, bronze, alumínio, aço e fibras técnicas</span>
+                </div>
+                <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface font-label text-label-md tabular-nums" data-design-text-token="label-md">
+                  ISO • RADAR
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Process Timeline -->
+      <section id="processo" class="bg-light-surface-container-low py-section">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-end">
+            <div class="lg:col-span-7 flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">LINHA DE MANUFATURA INTEGRADA</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                Seis estações do projeto à entrega seriada.
+              </h2>
+            </div>
+            <div class="lg:col-span-5">
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Selecione uma estação abaixo para inspecionar equipamentos, capacidade produtiva e materiais homologados em nossa planta.
+              </p>
+            </div>
+          </div>
+
+          <!-- Station Selector Pills -->
+          <div role="tablist" aria-label="Estações do processo produtivo" class="flex flex-wrap items-center gap-gutter-sm">
+            <button type="button" role="tab" aria-selected="true" data-station="ferramentaria" class="station-tab inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary transition-colors duration-state-change ease-state-change font-label text-label-md">
+              <span data-design-text-token="label-md">Ferramentaria</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-station="estamparia" class="station-tab inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-variant transition-colors duration-state-change ease-state-change font-label text-label-md">
+              <span data-design-text-token="label-md">Estamparia</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-station="usinagem" class="station-tab inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-variant transition-colors duration-state-change ease-state-change font-label text-label-md">
+              <span data-design-text-token="label-md">Usinagem CNC</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-station="corte" class="station-tab inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-variant transition-colors duration-state-change ease-state-change font-label text-label-md">
+              <span data-design-text-token="label-md">Corte de Perfil</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-station="injecao" class="station-tab inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-variant transition-colors duration-state-change ease-state-change font-label text-label-md">
+              <span data-design-text-token="label-md">Injeção &amp; Solda</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-station="montagem" class="station-tab inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-variant transition-colors duration-state-change ease-state-change font-label text-label-md">
+              <span data-design-text-token="label-md">Montagem &amp; Comex</span>
+            </button>
+          </div>
+
+          <!-- Active Station Detail Panel -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch bg-light-surface-container-lowest rounded-xl p-gutter-lg md:p-gutter-xl">
+            <div class="lg:col-span-6 flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-md">
+                  <span id="station-badge" class="font-label text-label-md text-light-secondary uppercase" data-design-text-token="label-md">ESTAÇÃO 01 • ENGENHARIA</span>
+                  <span id="station-metric" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-md tabular-nums" data-design-text-token="label-md">+60 ANOS DE KNOW-HOW</span>
+                </div>
+
+                <h3 id="station-title" class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">
+                  Ferramentaria Própria
+                </h3>
+
+                <p id="station-desc" class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                  Projetamos e construímos estampos progressivos e moldes de alta durabilidade há mais de 60 anos, com equipamentos de última geração e ferramenteiros especializados.
+                </p>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+                <div class="flex flex-col gap-gutter-xs p-gutter-md rounded-md bg-light-surface-container-low">
+                  <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">EQUIPAMENTOS</span>
+                  <span id="station-equip" class="font-title text-title-md text-light-on-surface text-balance" data-design-text-token="title-md">Eletroerosão, retíficas e centros CNC</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs p-gutter-md rounded-md bg-light-surface-container-low">
+                  <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">MATERIAIS</span>
+                  <span id="station-materials" class="font-title text-title-md text-light-on-surface text-balance" data-design-text-token="title-md">Aços ferramenta, metal duro e ligas</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 flex items-stretch">
+              <div class="w-full rounded-lg overflow-hidden bg-light-surface-container">
+                <img id="station-image" src="https://lh3.googleusercontent.com/aida/ALJJyrB9fs-DtOlOry7YpKVCz8yPsS2TPuzYyUdMF0RYWceb8xSYx6d2dCyZE3zDyoBoF46_o4oPQXySzqx8czzhmrTWSUk61uumEjlQfvvjQRekazD5Ug5IQtC2ed7WpvDUFG2SCLMeWO0QN1OSfRPbjLzO59NB_NA8FUZE8gfxlqt8khtlAlGgQBDrkamBeSXjW5gID5wJBCH3jJh242LfRe49MDYHkeLm3DQYxlntVgIPENGEAhJbc7RxPkYuSYAdfg" alt="Estampo progressivo de aço usinado em CNC na ferramentaria Estampex" class="w-full h-full min-h-72 object-cover" data-stitch-original-src="7d1a32446d2f812a===../../images/stamping_tooling_die.jpg">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Staggered Bento Capabilities Showcase -->
+      <section id="capacidades" class="max-w-7xl mx-auto px-page-margin py-section flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-end">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">CAPACIDADES &amp; PORTFÓLIO TÉCNICO</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Componentes desenhados para alto desempenho industrial.
+            </h2>
+          </div>
+          <div class="lg:col-span-5 flex lg:justify-end">
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Do áudio automotivo à eletrônica de potência, cada família de peças é fabricada sob desenho ou desenvolvida junto à sua engenharia.
+            </p>
+          </div>
+        </div>
+
+        <!-- Staggered Asymmetric Bento Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+          <!-- Large Feature Card (7 cols) -->
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="lg:col-span-7 flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-xl bg-light-surface-container-low text-light-on-surface">
+            <header class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-md">
+                <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">PERFIS EXTRUDADOS &amp; USINAGEM</span>
+                <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">ALUMÍNIO 6063 / 6061</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Dissipadores de Calor &amp; Perfis</h3>
+            </header>
+
+            <div class="rounded-lg overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAn3tRpRU1ShzHTKcjUuXR093uC3WGIhtnoPVIbHM9jfASZDDhA1BLkpq8EH5_NisQJD5zA3bFnHuikvpzLrttPpCQFd18--NwD07u0duaTrlwJhunnSpEhbRfChTwY-b5u6VFNGvhagG_vqYxyZH6bxzBzyhLfhwKAp5uzSd1Us6cdSXUrljBPhtdGouw_62gZ2sZXx0Kr73tsoyNPY27CpdwmNExOJJQA80A9LXUOh10kjW5P3XE6sZDiOQ" alt="Perfis e dissipadores de calor em alumínio cortados com precisão" class="w-full h-72 object-cover" data-stitch-original-src="d3ef505c2909a828===../../images/aluminum_heatsinks.jpg">
+            </div>
+
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-md">
+                Cortes técnicos programados em CLP, furação seriada e acabamento para fontes, amplificadores e sistemas LED.
+              </p>
+              <a href="#contato" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline shrink-0" data-design-text-token="label-lg">
+                <span>Cotar perfil</span>
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Right Stacked Column (5 cols) -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <!-- Top Right Card -->
+            <article data-component-id="card-filled" data-component-type="card" data-component-variant="filled" class="flex-1 flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-xl bg-light-surface-container text-light-on-surface">
+              <header class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">CONECTIVIDADE &amp; ENERGIA</span>
+                <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Terminais &amp; Chaves H-H</h3>
+              </header>
+              <div class="rounded-lg overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB-vYvkHT6hs5gZHEXDVD3dTXd0ivGnutcDkly9kgkTXUrMZrJ4rtu4LAwyFhmmyoJ7i00NFkE-wGt9MXSunoydA-9wKqqz6jnF11VXdtGW9Xjf2JUW0vCE76vXwrBdeZxxRvWBiT3bbg4WPKdnDiVjrvWvoWBjUwlwNxbkJZ0CvJMqU_F7lJuRhPws5UN14xtn9llimFx2-yvHzuIKvcBqHP3yVsMEleYhB_dMq4ojyMUIwSXtlY9NJeCjvBUuLr8J" alt="Terminais elétricos usinados em latão e conectores de cobre" class="w-full h-44 object-cover" data-stitch-original-src="97685cc5d82e8e78===../../images/cnc_machined_terminals.jpg">
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Terminais estampados e torneados em latão e cobre estanhado para aplicações elétricas, automotivas e linha branca.
+              </p>
+            </article>
+
+            <!-- Bottom Right Accent Card -->
+            <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-xl bg-light-surface-variant text-light-on-surface">
+              <header class="flex items-center justify-between gap-gutter-sm">
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Som Automotivo &amp; Eletroeletrônicos</h3>
+                <span class="material-symbols-outlined text-light-primary" aria-hidden="true">settings_input_component</span>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Acessórios, suportes, blindagens e conjuntos montados com dispositivos automáticos para máxima repetibilidade.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Heritage & International Trade Contrast Band -->
+      <section id="historia" class="bg-light-primary text-light-on-primary py-section">
+        <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <span class="font-label text-label-md text-light-on-primary-container" data-design-text-token="label-md">TRADIÇÃO DESDE OS ANOS 1960</span>
+            <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-primary text-balance" data-design-text-token="display-md">
+              Dos primeiros rádios e televisores à engenharia global.
+            </h2>
+            <p class="font-body text-body-lg text-light-on-primary-container text-pretty max-w-prose" data-design-text-token="body-lg">
+              Mantemos nossa raiz na precisão eletrônica enquanto ampliamos a capacidade para o setor automotivo, iluminação e importação direta com habilitação RADAR própria.
+            </p>
+          </div>
+
+          <div class="lg:col-span-5 grid grid-cols-2 gap-gutter-md">
+            <div class="p-gutter-lg rounded-xl bg-light-primary-container flex flex-col gap-gutter-xs">
+              <span class="font-display text-display-md text-light-on-primary tabular-nums" data-design-text-token="display-md">+60</span>
+              <span class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">Anos projetando estampos e moldes</span>
+            </div>
+            <div class="p-gutter-lg rounded-xl bg-light-primary-container flex flex-col gap-gutter-xs">
+              <span class="font-display text-display-md text-light-on-primary tabular-nums" data-design-text-token="display-md">160t</span>
+              <span class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">Capacidade máxima em prensas</span>
+            </div>
+            <div class="p-gutter-lg rounded-xl bg-light-primary-container flex flex-col gap-gutter-xs col-span-2">
+              <span class="font-title text-title-lg text-light-on-primary" data-design-text-token="title-lg">Comércio Exterior &amp; Logística RADAR</span>
+              <span class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">Consultoria, desenvolvimento internacional de peças e agenciamento completo.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Engineering CTA Band -->
+      <section id="contato" class="max-w-7xl mx-auto px-page-margin py-section">
+        <div class="rounded-xl bg-light-surface-container-high p-gutter-xl md:p-section flex flex-col lg:flex-row items-start lg:items-center justify-between gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">ATENDIMENTO TÉCNICO &amp; COMERCIAL</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Pronto para especificar seu próximo lote com a nossa engenharia?
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Envie seu desenho técnico ou amostra física para análise de viabilidade em estamparia, usinagem CNC, injeção ou corte de perfil.
+            </p>
+          </div>
+
+          <div class="flex flex-col sm:flex-row items-start sm:items-center gap-gutter-md shrink-0">
+            <!-- COMPONENT: button-with-icon -->
+            <a href="mailto:estampex@estampex.com.br" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+              <span data-design-text-token="label-lg">Falar com a engenharia</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-low">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Estampex Indústria e Comércio</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Estamparia, Usinagem, Ferramentaria e Comércio Exterior — São Paulo, Brasil</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-lg font-label text-label-md text-light-on-surface-variant">
+          <span data-design-text-token="label-md">estampex@estampex.com.br</span>
+          <span data-design-text-token="label-md">Vendas • Engenharia • Comex</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Interactive Process Timeline Script -->
+  <script data-stitch-original-script="7d1a32446d2f812a===../../images/stamping_tooling_die.jpg|||1509f435f46ff2a5===../../images/hero_precision_parts.jpg|||97685cc5d82e8e78===../../images/cnc_machined_terminals.jpg|||d3ef505c2909a828===../../images/aluminum_heatsinks.jpg|||1509f435f46ff2a5===../../images/hero_precision_parts.jpg|||97685cc5d82e8e78===../../images/cnc_machined_terminals.jpg">
+    (function () {
+      const stations = {
+        ferramentaria: {
+          badge: "ESTAÇÃO 01 • ENGENHARIA",
+          metric: "+60 ANOS DE KNOW-HOW",
+          title: "Ferramentaria Própria",
+          desc: "Projetamos e construímos estampos progressivos e moldes de alta durabilidade há mais de 60 anos, com equipamentos de última geração e ferramenteiros especializados.",
+          equip: "Eletroerosão, retíficas e centros CNC",
+          materials: "Aços ferramenta, metal duro e ligas",
+          img: "https://lh3.googleusercontent.com/aida/ALJJyrB9fs-DtOlOry7YpKVCz8yPsS2TPuzYyUdMF0RYWceb8xSYx6d2dCyZE3zDyoBoF46_o4oPQXySzqx8czzhmrTWSUk61uumEjlQfvvjQRekazD5Ug5IQtC2ed7WpvDUFG2SCLMeWO0QN1OSfRPbjLzO59NB_NA8FUZE8gfxlqt8khtlAlGgQBDrkamBeSXjW5gID5wJBCH3jJh242LfRe49MDYHkeLm3DQYxlntVgIPENGEAhJbc7RxPkYuSYAdfg",
+          alt: "Estampo progressivo de aço usinado em CNC na ferramentaria Estampex"
+        },
+        estamparia: {
+          badge: "ESTAÇÃO 02 • CONFORMAÇÃO",
+          metric: "1 A 160 TONELADAS",
+          title: "Estamparia de Precisão",
+          desc: "Parque fabril equipado com prensas excêntricas e hidráulicas de 1 a 160 toneladas, dobradeiras e alimentadores automáticos para grandes e médios lotes.",
+          equip: "Prensas 1–160 t, dobradeiras e CNC",
+          materials: "Latão, aço, cobre, alumínio, bronze e fibras",
+          img: "https://lh3.googleusercontent.com/aida/ALJJyrBl8WXWATXbQqh-AmdNB3bpqKBXHpXEpfBs66x0Rn88F_9y3qRLj7k4jvsbQLkX_flZW0qyWGY1usemfgrR-QOCH3obJp3g01PgVuGNqC7SqnDJwMfniSA0WRdhCdW-W2LWrpsuWN_1TCm-mG-c1gxvy8VDIsG0GXNHY9cQPH5oF8bLzVcD7Nmxnd0peHei40qGsof5vs57cyxR49kaHtBvo5_GgmO1sI_SAwtirAiy-uA3i5D7folUCWcEKqd-sA",
+          alt: "Componentes estampados em latão, cobre e alumínio"
+        },
+        usinagem: {
+          badge: "ESTAÇÃO 03 • REMOÇÃO DE CAVACO",
+          metric: "TOLERÂNCIA CENTESIMAL",
+          title: "Usinagem CNC & Tornos",
+          desc: "Produzimos peças seriadas em Centro de Usinagem, Tornos Automáticos e Revólver com repetibilidade rigorosa conforme desenho técnico do cliente.",
+          equip: "Centros de Usinagem e Tornos Automáticos",
+          materials: "Latão, bronze, cobre, nylon, alumínio e aços",
+          img: "https://lh3.googleusercontent.com/aida/ALJJyrB-vYvkHT6hs5gZHEXDVD3dTXd0ivGnutcDkly9kgkTXUrMZrJ4rtu4LAwyFhmmyoJ7i00NFkE-wGt9MXSunoydA-9wKqqz6jnF11VXdtGW9Xjf2JUW0vCE76vXwrBdeZxxRvWBiT3bbg4WPKdnDiVjrvWvoWBjUwlwNxbkJZ0CvJMqU_F7lJuRhPws5UN14xtn9llimFx2-yvHzuIKvcBqHP3yVsMEleYhB_dMq4ojyMUIwSXtlY9NJeCjvBUuLr8J",
+          alt: "Terminais elétricos e peças usinadas em torno CNC"
+        },
+        corte: {
+          badge: "ESTAÇÃO 04 • PERFILADOS",
+          metric: "CONTROLE CLP",
+          title: "Corte Técnico de Perfil",
+          desc: "Realizamos cortes técnicos em perfilados de alumínio nos mais variados tipos e tamanhos em máquinas automáticas programadas em CLP, garantindo baixas tolerâncias.",
+          equip: "Serras automáticas programadas em CLP",
+          materials: "Perfis extrudados de alumínio e dissipadores",
+          img: "https://lh3.googleusercontent.com/aida/ALJJyrAn3tRpRU1ShzHTKcjUuXR093uC3WGIhtnoPVIbHM9jfASZDDhA1BLkpq8EH5_NisQJD5zA3bFnHuikvpzLrttPpCQFd18--NwD07u0duaTrlwJhunnSpEhbRfChTwY-b5u6VFNGvhagG_vqYxyZH6bxzBzyhLfhwKAp5uzSd1Us6cdSXUrljBPhtdGouw_62gZ2sZXx0Kr73tsoyNPY27CpdwmNExOJJQA80A9LXUOh10kjW5P3XE6sZDiOQ",
+          alt: "Perfis e dissipadores de alumínio cortados em máquina CLP"
+        },
+        injecao: {
+          badge: "ESTAÇÃO 05 • POLÍMEROS & UNIÃO",
+          metric: "ABS • PA • SOLDAGEM",
+          title: "Injeção Plástica & Solda",
+          desc: "Injeção de peças plásticas técnicas integradas a processos de solda em alumínio executados por equipe altamente capacitada.",
+          equip: "Injetoras automáticas e células de solda TIG/MIG",
+          materials: "ABS, PSAI, Poliamida, PEBD e Alumínio",
+          img: "https://lh3.googleusercontent.com/aida/ALJJyrBl8WXWATXbQqh-AmdNB3bpqKBXHpXEpfBs66x0Rn88F_9y3qRLj7k4jvsbQLkX_flZW0qyWGY1usemfgrR-QOCH3obJp3g01PgVuGNqC7SqnDJwMfniSA0WRdhCdW-W2LWrpsuWN_1TCm-mG-c1gxvy8VDIsG0GXNHY9cQPH5oF8bLzVcD7Nmxnd0peHei40qGsof5vs57cyxR49kaHtBvo5_GgmO1sI_SAwtirAiy-uA3i5D7folUCWcEKqd-sA",
+          alt: "Conjuntos técnicos com componentes metálicos e poliméricos"
+        },
+        montagem: {
+          badge: "ESTAÇÃO 06 • ENTREGA GLOBAL",
+          metric: "RADAR PRÓPRIO",
+          title: "Montagem & Comércio Exterior",
+          desc: "Linha de montagem com dispositivos automáticos para maior eficiência, somada à consultoria e logística internacional com habilitação RADAR.",
+          equip: "Dispositivos automáticos de montagem",
+          materials: "Conjuntos eletromecânicos e importação direta",
+          img: "https://lh3.googleusercontent.com/aida/ALJJyrB-vYvkHT6hs5gZHEXDVD3dTXd0ivGnutcDkly9kgkTXUrMZrJ4rtu4LAwyFhmmyoJ7i00NFkE-wGt9MXSunoydA-9wKqqz6jnF11VXdtGW9Xjf2JUW0vCE76vXwrBdeZxxRvWBiT3bbg4WPKdnDiVjrvWvoWBjUwlwNxbkJZ0CvJMqU_F7lJuRhPws5UN14xtn9llimFx2-yvHzuIKvcBqHP3yVsMEleYhB_dMq4ojyMUIwSXtlY9NJeCjvBUuLr8J",
+          alt: "Subconjuntos montados e prontos para expedição industrial"
+        }
+      };
+
+      const tabs = document.querySelectorAll('.station-tab');
+      const badgeEl = document.getElementById('station-badge');
+      const metricEl = document.getElementById('station-metric');
+      const titleEl = document.getElementById('station-title');
+      const descEl = document.getElementById('station-desc');
+      const equipEl = document.getElementById('station-equip');
+      const materialsEl = document.getElementById('station-materials');
+      const imgEl = document.getElementById('station-image');
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          const key = tab.getAttribute('data-station');
+          const data = stations[key];
+          if (!data) return;
+
+          tabs.forEach(function (t) {
+            t.setAttribute('aria-selected', 'false');
+            t.classList.remove('bg-light-primary', 'text-light-on-primary');
+            t.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface', 'border', 'border-light-outline-variant');
+          });
+
+          tab.setAttribute('aria-selected', 'true');
+          tab.classList.remove('bg-light-surface-container-lowest', 'text-light-on-surface', 'border', 'border-light-outline-variant');
+          tab.classList.add('bg-light-primary', 'text-light-on-primary');
+
+          badgeEl.textContent = data.badge;
+          metricEl.textContent = data.metric;
+          titleEl.textContent = data.title;
+          descEl.textContent = data.desc;
+          equipEl.textContent = data.equip;
+          materialsEl.textContent = data.materials;
+          imgEl.src = data.img;
+          imgEl.alt = data.alt;
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
